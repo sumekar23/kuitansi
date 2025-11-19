@@ -1,0 +1,2 @@
+# kuitansi
+Membuat kwitansi otomatis
